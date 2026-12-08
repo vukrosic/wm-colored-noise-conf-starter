@@ -1,0 +1,16 @@
+{"tag": "reach-d300-rs-Wbig", "script": "wm.py", "args": {"task": "reach", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "beta": 0.0, "nstd": 2.0}}
+{"tag": "reach-true-rs-Wbig", "script": "wm.py", "args": {"task": "reach", "planner": "true_rs", "K": 512, "beta": 0.0, "nstd": 2.0}}
+{"tag": "reach-d300-cem-Wbig", "script": "wm.py", "args": {"task": "reach", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "beta": 0.0, "nstd": 2.0}}
+{"tag": "reach-true-cem-Wbig", "script": "wm.py", "args": {"task": "reach", "planner": "true_cem", "K": 256, "iters": 2, "beta": 0.0, "nstd": 2.0}}
+{"tag": "rooms-d300-rs-Wbig", "script": "wm.py", "args": {"task": "rooms", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "beta": 0.0, "nstd": 2.0}}
+{"tag": "rooms-true-rs-Wbig", "script": "wm.py", "args": {"task": "rooms", "planner": "true_rs", "K": 512, "beta": 0.0, "nstd": 2.0}}
+{"tag": "rooms-d300-cem-Wbig", "script": "wm.py", "args": {"task": "rooms", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "beta": 0.0, "nstd": 2.0}}
+{"tag": "rooms-true-cem-Wbig", "script": "wm.py", "args": {"task": "rooms", "planner": "true_cem", "K": 256, "iters": 2, "beta": 0.0, "nstd": 2.0}}
+{"tag": "push-d300-rs-Wbig", "script": "wm.py", "args": {"task": "push", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "beta": 0.0, "nstd": 2.0}}
+{"tag": "push-true-rs-Wbig", "script": "wm.py", "args": {"task": "push", "planner": "true_rs", "K": 512, "beta": 0.0, "nstd": 2.0}}
+{"tag": "push-d300-cem-Wbig", "script": "wm.py", "args": {"task": "push", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "beta": 0.0, "nstd": 2.0}}
+{"tag": "push-true-cem-Wbig", "script": "wm.py", "args": {"task": "push", "planner": "true_cem", "K": 256, "iters": 2, "beta": 0.0, "nstd": 2.0}}
+{"tag": "wind-d300-rs-Wbig", "script": "wm.py", "args": {"task": "wind", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "beta": 0.0, "nstd": 2.0}}
+{"tag": "wind-true-rs-Wbig", "script": "wm.py", "args": {"task": "wind", "planner": "true_rs", "K": 512, "beta": 0.0, "nstd": 2.0}}
+{"tag": "wind-d300-cem-Wbig", "script": "wm.py", "args": {"task": "wind", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "beta": 0.0, "nstd": 2.0}}
+{"tag": "wind-true-cem-Wbig", "script": "wm.py", "args": {"task": "wind", "planner": "true_cem", "K": 256, "iters": 2, "beta": 0.0, "nstd": 2.0}}

@@ -1,0 +1,176 @@
+{"tag": "reach-d300-rs-U-o25", "script": "wm.py", "args": {"task": "reach", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "offset": 25}}
+{"tag": "reach-true-rs-U-o25", "script": "wm.py", "args": {"task": "reach", "planner": "true_rs", "K": 512, "offset": 25}}
+{"tag": "reach-d300-rs-W-o25", "script": "wm.py", "args": {"task": "reach", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "beta": 0.0, "offset": 25}}
+{"tag": "reach-true-rs-W-o25", "script": "wm.py", "args": {"task": "reach", "planner": "true_rs", "K": 512, "beta": 0.0, "offset": 25}}
+{"tag": "reach-d300-rs-A9-o25", "script": "wm.py", "args": {"task": "reach", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "ar": 0.9, "offset": 25}}
+{"tag": "reach-true-rs-A9-o25", "script": "wm.py", "args": {"task": "reach", "planner": "true_rs", "K": 512, "ar": 0.9, "offset": 25}}
+{"tag": "reach-d300-rs-A95-o25", "script": "wm.py", "args": {"task": "reach", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "ar": 0.95, "offset": 25}}
+{"tag": "reach-true-rs-A95-o25", "script": "wm.py", "args": {"task": "reach", "planner": "true_rs", "K": 512, "ar": 0.95, "offset": 25}}
+{"tag": "reach-d300-rs-A1-o25", "script": "wm.py", "args": {"task": "reach", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "ar": 1.0, "offset": 25}}
+{"tag": "reach-true-rs-A1-o25", "script": "wm.py", "args": {"task": "reach", "planner": "true_rs", "K": 512, "ar": 1.0, "offset": 25}}
+{"tag": "reach-d300-rs-A1", "script": "wm.py", "args": {"task": "reach", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "ar": 1.0, "offset": 50}}
+{"tag": "reach-true-rs-A1", "script": "wm.py", "args": {"task": "reach", "planner": "true_rs", "K": 512, "ar": 1.0, "offset": 50}}
+{"tag": "reach-d300-rs-U-o75", "script": "wm.py", "args": {"task": "reach", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "offset": 75}}
+{"tag": "reach-true-rs-U-o75", "script": "wm.py", "args": {"task": "reach", "planner": "true_rs", "K": 512, "offset": 75}}
+{"tag": "reach-d300-rs-W-o75", "script": "wm.py", "args": {"task": "reach", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "beta": 0.0, "offset": 75}}
+{"tag": "reach-true-rs-W-o75", "script": "wm.py", "args": {"task": "reach", "planner": "true_rs", "K": 512, "beta": 0.0, "offset": 75}}
+{"tag": "reach-d300-rs-A9-o75", "script": "wm.py", "args": {"task": "reach", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "ar": 0.9, "offset": 75}}
+{"tag": "reach-true-rs-A9-o75", "script": "wm.py", "args": {"task": "reach", "planner": "true_rs", "K": 512, "ar": 0.9, "offset": 75}}
+{"tag": "reach-d300-rs-A95-o75", "script": "wm.py", "args": {"task": "reach", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "ar": 0.95, "offset": 75}}
+{"tag": "reach-true-rs-A95-o75", "script": "wm.py", "args": {"task": "reach", "planner": "true_rs", "K": 512, "ar": 0.95, "offset": 75}}
+{"tag": "reach-d300-rs-A1-o75", "script": "wm.py", "args": {"task": "reach", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "ar": 1.0, "offset": 75}}
+{"tag": "reach-true-rs-A1-o75", "script": "wm.py", "args": {"task": "reach", "planner": "true_rs", "K": 512, "ar": 1.0, "offset": 75}}
+{"tag": "reach-d300-cem-U-o25", "script": "wm.py", "args": {"task": "reach", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "offset": 25}}
+{"tag": "reach-true-cem-U-o25", "script": "wm.py", "args": {"task": "reach", "planner": "true_cem", "K": 256, "iters": 2, "offset": 25}}
+{"tag": "reach-d300-cem-W-o25", "script": "wm.py", "args": {"task": "reach", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "beta": 0.0, "offset": 25}}
+{"tag": "reach-true-cem-W-o25", "script": "wm.py", "args": {"task": "reach", "planner": "true_cem", "K": 256, "iters": 2, "beta": 0.0, "offset": 25}}
+{"tag": "reach-d300-cem-A9-o25", "script": "wm.py", "args": {"task": "reach", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "ar": 0.9, "offset": 25}}
+{"tag": "reach-true-cem-A9-o25", "script": "wm.py", "args": {"task": "reach", "planner": "true_cem", "K": 256, "iters": 2, "ar": 0.9, "offset": 25}}
+{"tag": "reach-d300-cem-A95-o25", "script": "wm.py", "args": {"task": "reach", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "ar": 0.95, "offset": 25}}
+{"tag": "reach-true-cem-A95-o25", "script": "wm.py", "args": {"task": "reach", "planner": "true_cem", "K": 256, "iters": 2, "ar": 0.95, "offset": 25}}
+{"tag": "reach-d300-cem-A1-o25", "script": "wm.py", "args": {"task": "reach", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "ar": 1.0, "offset": 25}}
+{"tag": "reach-true-cem-A1-o25", "script": "wm.py", "args": {"task": "reach", "planner": "true_cem", "K": 256, "iters": 2, "ar": 1.0, "offset": 25}}
+{"tag": "reach-d300-cem-A1", "script": "wm.py", "args": {"task": "reach", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "ar": 1.0, "offset": 50}}
+{"tag": "reach-true-cem-A1", "script": "wm.py", "args": {"task": "reach", "planner": "true_cem", "K": 256, "iters": 2, "ar": 1.0, "offset": 50}}
+{"tag": "reach-d300-cem-U-o75", "script": "wm.py", "args": {"task": "reach", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "offset": 75}}
+{"tag": "reach-true-cem-U-o75", "script": "wm.py", "args": {"task": "reach", "planner": "true_cem", "K": 256, "iters": 2, "offset": 75}}
+{"tag": "reach-d300-cem-W-o75", "script": "wm.py", "args": {"task": "reach", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "beta": 0.0, "offset": 75}}
+{"tag": "reach-true-cem-W-o75", "script": "wm.py", "args": {"task": "reach", "planner": "true_cem", "K": 256, "iters": 2, "beta": 0.0, "offset": 75}}
+{"tag": "reach-d300-cem-A9-o75", "script": "wm.py", "args": {"task": "reach", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "ar": 0.9, "offset": 75}}
+{"tag": "reach-true-cem-A9-o75", "script": "wm.py", "args": {"task": "reach", "planner": "true_cem", "K": 256, "iters": 2, "ar": 0.9, "offset": 75}}
+{"tag": "reach-d300-cem-A95-o75", "script": "wm.py", "args": {"task": "reach", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "ar": 0.95, "offset": 75}}
+{"tag": "reach-true-cem-A95-o75", "script": "wm.py", "args": {"task": "reach", "planner": "true_cem", "K": 256, "iters": 2, "ar": 0.95, "offset": 75}}
+{"tag": "reach-d300-cem-A1-o75", "script": "wm.py", "args": {"task": "reach", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "ar": 1.0, "offset": 75}}
+{"tag": "reach-true-cem-A1-o75", "script": "wm.py", "args": {"task": "reach", "planner": "true_cem", "K": 256, "iters": 2, "ar": 1.0, "offset": 75}}
+{"tag": "rooms-d300-rs-U-o25", "script": "wm.py", "args": {"task": "rooms", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "offset": 25}}
+{"tag": "rooms-true-rs-U-o25", "script": "wm.py", "args": {"task": "rooms", "planner": "true_rs", "K": 512, "offset": 25}}
+{"tag": "rooms-d300-rs-W-o25", "script": "wm.py", "args": {"task": "rooms", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "beta": 0.0, "offset": 25}}
+{"tag": "rooms-true-rs-W-o25", "script": "wm.py", "args": {"task": "rooms", "planner": "true_rs", "K": 512, "beta": 0.0, "offset": 25}}
+{"tag": "rooms-d300-rs-A9-o25", "script": "wm.py", "args": {"task": "rooms", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "ar": 0.9, "offset": 25}}
+{"tag": "rooms-true-rs-A9-o25", "script": "wm.py", "args": {"task": "rooms", "planner": "true_rs", "K": 512, "ar": 0.9, "offset": 25}}
+{"tag": "rooms-d300-rs-A95-o25", "script": "wm.py", "args": {"task": "rooms", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "ar": 0.95, "offset": 25}}
+{"tag": "rooms-true-rs-A95-o25", "script": "wm.py", "args": {"task": "rooms", "planner": "true_rs", "K": 512, "ar": 0.95, "offset": 25}}
+{"tag": "rooms-d300-rs-A1-o25", "script": "wm.py", "args": {"task": "rooms", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "ar": 1.0, "offset": 25}}
+{"tag": "rooms-true-rs-A1-o25", "script": "wm.py", "args": {"task": "rooms", "planner": "true_rs", "K": 512, "ar": 1.0, "offset": 25}}
+{"tag": "rooms-d300-rs-A1", "script": "wm.py", "args": {"task": "rooms", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "ar": 1.0, "offset": 50}}
+{"tag": "rooms-true-rs-A1", "script": "wm.py", "args": {"task": "rooms", "planner": "true_rs", "K": 512, "ar": 1.0, "offset": 50}}
+{"tag": "rooms-d300-rs-U-o75", "script": "wm.py", "args": {"task": "rooms", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "offset": 75}}
+{"tag": "rooms-true-rs-U-o75", "script": "wm.py", "args": {"task": "rooms", "planner": "true_rs", "K": 512, "offset": 75}}
+{"tag": "rooms-d300-rs-W-o75", "script": "wm.py", "args": {"task": "rooms", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "beta": 0.0, "offset": 75}}
+{"tag": "rooms-true-rs-W-o75", "script": "wm.py", "args": {"task": "rooms", "planner": "true_rs", "K": 512, "beta": 0.0, "offset": 75}}
+{"tag": "rooms-d300-rs-A9-o75", "script": "wm.py", "args": {"task": "rooms", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "ar": 0.9, "offset": 75}}
+{"tag": "rooms-true-rs-A9-o75", "script": "wm.py", "args": {"task": "rooms", "planner": "true_rs", "K": 512, "ar": 0.9, "offset": 75}}
+{"tag": "rooms-d300-rs-A95-o75", "script": "wm.py", "args": {"task": "rooms", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "ar": 0.95, "offset": 75}}
+{"tag": "rooms-true-rs-A95-o75", "script": "wm.py", "args": {"task": "rooms", "planner": "true_rs", "K": 512, "ar": 0.95, "offset": 75}}
+{"tag": "rooms-d300-rs-A1-o75", "script": "wm.py", "args": {"task": "rooms", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "ar": 1.0, "offset": 75}}
+{"tag": "rooms-true-rs-A1-o75", "script": "wm.py", "args": {"task": "rooms", "planner": "true_rs", "K": 512, "ar": 1.0, "offset": 75}}
+{"tag": "rooms-d300-cem-U-o25", "script": "wm.py", "args": {"task": "rooms", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "offset": 25}}
+{"tag": "rooms-true-cem-U-o25", "script": "wm.py", "args": {"task": "rooms", "planner": "true_cem", "K": 256, "iters": 2, "offset": 25}}
+{"tag": "rooms-d300-cem-W-o25", "script": "wm.py", "args": {"task": "rooms", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "beta": 0.0, "offset": 25}}
+{"tag": "rooms-true-cem-W-o25", "script": "wm.py", "args": {"task": "rooms", "planner": "true_cem", "K": 256, "iters": 2, "beta": 0.0, "offset": 25}}
+{"tag": "rooms-d300-cem-A9-o25", "script": "wm.py", "args": {"task": "rooms", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "ar": 0.9, "offset": 25}}
+{"tag": "rooms-true-cem-A9-o25", "script": "wm.py", "args": {"task": "rooms", "planner": "true_cem", "K": 256, "iters": 2, "ar": 0.9, "offset": 25}}
+{"tag": "rooms-d300-cem-A95-o25", "script": "wm.py", "args": {"task": "rooms", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "ar": 0.95, "offset": 25}}
+{"tag": "rooms-true-cem-A95-o25", "script": "wm.py", "args": {"task": "rooms", "planner": "true_cem", "K": 256, "iters": 2, "ar": 0.95, "offset": 25}}
+{"tag": "rooms-d300-cem-A1-o25", "script": "wm.py", "args": {"task": "rooms", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "ar": 1.0, "offset": 25}}
+{"tag": "rooms-true-cem-A1-o25", "script": "wm.py", "args": {"task": "rooms", "planner": "true_cem", "K": 256, "iters": 2, "ar": 1.0, "offset": 25}}
+{"tag": "rooms-d300-cem-A1", "script": "wm.py", "args": {"task": "rooms", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "ar": 1.0, "offset": 50}}
+{"tag": "rooms-true-cem-A1", "script": "wm.py", "args": {"task": "rooms", "planner": "true_cem", "K": 256, "iters": 2, "ar": 1.0, "offset": 50}}
+{"tag": "rooms-d300-cem-U-o75", "script": "wm.py", "args": {"task": "rooms", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "offset": 75}}
+{"tag": "rooms-true-cem-U-o75", "script": "wm.py", "args": {"task": "rooms", "planner": "true_cem", "K": 256, "iters": 2, "offset": 75}}
+{"tag": "rooms-d300-cem-W-o75", "script": "wm.py", "args": {"task": "rooms", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "beta": 0.0, "offset": 75}}
+{"tag": "rooms-true-cem-W-o75", "script": "wm.py", "args": {"task": "rooms", "planner": "true_cem", "K": 256, "iters": 2, "beta": 0.0, "offset": 75}}
+{"tag": "rooms-d300-cem-A9-o75", "script": "wm.py", "args": {"task": "rooms", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "ar": 0.9, "offset": 75}}
+{"tag": "rooms-true-cem-A9-o75", "script": "wm.py", "args": {"task": "rooms", "planner": "true_cem", "K": 256, "iters": 2, "ar": 0.9, "offset": 75}}
+{"tag": "rooms-d300-cem-A95-o75", "script": "wm.py", "args": {"task": "rooms", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "ar": 0.95, "offset": 75}}
+{"tag": "rooms-true-cem-A95-o75", "script": "wm.py", "args": {"task": "rooms", "planner": "true_cem", "K": 256, "iters": 2, "ar": 0.95, "offset": 75}}
+{"tag": "rooms-d300-cem-A1-o75", "script": "wm.py", "args": {"task": "rooms", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "ar": 1.0, "offset": 75}}
+{"tag": "rooms-true-cem-A1-o75", "script": "wm.py", "args": {"task": "rooms", "planner": "true_cem", "K": 256, "iters": 2, "ar": 1.0, "offset": 75}}
+{"tag": "push-d300-rs-U-o25", "script": "wm.py", "args": {"task": "push", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "offset": 25}}
+{"tag": "push-true-rs-U-o25", "script": "wm.py", "args": {"task": "push", "planner": "true_rs", "K": 512, "offset": 25}}
+{"tag": "push-d300-rs-W-o25", "script": "wm.py", "args": {"task": "push", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "beta": 0.0, "offset": 25}}
+{"tag": "push-true-rs-W-o25", "script": "wm.py", "args": {"task": "push", "planner": "true_rs", "K": 512, "beta": 0.0, "offset": 25}}
+{"tag": "push-d300-rs-A9-o25", "script": "wm.py", "args": {"task": "push", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "ar": 0.9, "offset": 25}}
+{"tag": "push-true-rs-A9-o25", "script": "wm.py", "args": {"task": "push", "planner": "true_rs", "K": 512, "ar": 0.9, "offset": 25}}
+{"tag": "push-d300-rs-A95-o25", "script": "wm.py", "args": {"task": "push", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "ar": 0.95, "offset": 25}}
+{"tag": "push-true-rs-A95-o25", "script": "wm.py", "args": {"task": "push", "planner": "true_rs", "K": 512, "ar": 0.95, "offset": 25}}
+{"tag": "push-d300-rs-A1-o25", "script": "wm.py", "args": {"task": "push", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "ar": 1.0, "offset": 25}}
+{"tag": "push-true-rs-A1-o25", "script": "wm.py", "args": {"task": "push", "planner": "true_rs", "K": 512, "ar": 1.0, "offset": 25}}
+{"tag": "push-d300-rs-A1", "script": "wm.py", "args": {"task": "push", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "ar": 1.0, "offset": 50}}
+{"tag": "push-true-rs-A1", "script": "wm.py", "args": {"task": "push", "planner": "true_rs", "K": 512, "ar": 1.0, "offset": 50}}
+{"tag": "push-d300-rs-U-o75", "script": "wm.py", "args": {"task": "push", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "offset": 75}}
+{"tag": "push-true-rs-U-o75", "script": "wm.py", "args": {"task": "push", "planner": "true_rs", "K": 512, "offset": 75}}
+{"tag": "push-d300-rs-W-o75", "script": "wm.py", "args": {"task": "push", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "beta": 0.0, "offset": 75}}
+{"tag": "push-true-rs-W-o75", "script": "wm.py", "args": {"task": "push", "planner": "true_rs", "K": 512, "beta": 0.0, "offset": 75}}
+{"tag": "push-d300-rs-A9-o75", "script": "wm.py", "args": {"task": "push", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "ar": 0.9, "offset": 75}}
+{"tag": "push-true-rs-A9-o75", "script": "wm.py", "args": {"task": "push", "planner": "true_rs", "K": 512, "ar": 0.9, "offset": 75}}
+{"tag": "push-d300-rs-A95-o75", "script": "wm.py", "args": {"task": "push", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "ar": 0.95, "offset": 75}}
+{"tag": "push-true-rs-A95-o75", "script": "wm.py", "args": {"task": "push", "planner": "true_rs", "K": 512, "ar": 0.95, "offset": 75}}
+{"tag": "push-d300-rs-A1-o75", "script": "wm.py", "args": {"task": "push", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "ar": 1.0, "offset": 75}}
+{"tag": "push-true-rs-A1-o75", "script": "wm.py", "args": {"task": "push", "planner": "true_rs", "K": 512, "ar": 1.0, "offset": 75}}
+{"tag": "push-d300-cem-U-o25", "script": "wm.py", "args": {"task": "push", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "offset": 25}}
+{"tag": "push-true-cem-U-o25", "script": "wm.py", "args": {"task": "push", "planner": "true_cem", "K": 256, "iters": 2, "offset": 25}}
+{"tag": "push-d300-cem-W-o25", "script": "wm.py", "args": {"task": "push", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "beta": 0.0, "offset": 25}}
+{"tag": "push-true-cem-W-o25", "script": "wm.py", "args": {"task": "push", "planner": "true_cem", "K": 256, "iters": 2, "beta": 0.0, "offset": 25}}
+{"tag": "push-d300-cem-A9-o25", "script": "wm.py", "args": {"task": "push", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "ar": 0.9, "offset": 25}}
+{"tag": "push-true-cem-A9-o25", "script": "wm.py", "args": {"task": "push", "planner": "true_cem", "K": 256, "iters": 2, "ar": 0.9, "offset": 25}}
+{"tag": "push-d300-cem-A95-o25", "script": "wm.py", "args": {"task": "push", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "ar": 0.95, "offset": 25}}
+{"tag": "push-true-cem-A95-o25", "script": "wm.py", "args": {"task": "push", "planner": "true_cem", "K": 256, "iters": 2, "ar": 0.95, "offset": 25}}
+{"tag": "push-d300-cem-A1-o25", "script": "wm.py", "args": {"task": "push", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "ar": 1.0, "offset": 25}}
+{"tag": "push-true-cem-A1-o25", "script": "wm.py", "args": {"task": "push", "planner": "true_cem", "K": 256, "iters": 2, "ar": 1.0, "offset": 25}}
+{"tag": "push-d300-cem-A1", "script": "wm.py", "args": {"task": "push", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "ar": 1.0, "offset": 50}}
+{"tag": "push-true-cem-A1", "script": "wm.py", "args": {"task": "push", "planner": "true_cem", "K": 256, "iters": 2, "ar": 1.0, "offset": 50}}
+{"tag": "push-d300-cem-U-o75", "script": "wm.py", "args": {"task": "push", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "offset": 75}}
+{"tag": "push-true-cem-U-o75", "script": "wm.py", "args": {"task": "push", "planner": "true_cem", "K": 256, "iters": 2, "offset": 75}}
+{"tag": "push-d300-cem-W-o75", "script": "wm.py", "args": {"task": "push", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "beta": 0.0, "offset": 75}}
+{"tag": "push-true-cem-W-o75", "script": "wm.py", "args": {"task": "push", "planner": "true_cem", "K": 256, "iters": 2, "beta": 0.0, "offset": 75}}
+{"tag": "push-d300-cem-A9-o75", "script": "wm.py", "args": {"task": "push", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "ar": 0.9, "offset": 75}}
+{"tag": "push-true-cem-A9-o75", "script": "wm.py", "args": {"task": "push", "planner": "true_cem", "K": 256, "iters": 2, "ar": 0.9, "offset": 75}}
+{"tag": "push-d300-cem-A95-o75", "script": "wm.py", "args": {"task": "push", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "ar": 0.95, "offset": 75}}
+{"tag": "push-true-cem-A95-o75", "script": "wm.py", "args": {"task": "push", "planner": "true_cem", "K": 256, "iters": 2, "ar": 0.95, "offset": 75}}
+{"tag": "push-d300-cem-A1-o75", "script": "wm.py", "args": {"task": "push", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "ar": 1.0, "offset": 75}}
+{"tag": "push-true-cem-A1-o75", "script": "wm.py", "args": {"task": "push", "planner": "true_cem", "K": 256, "iters": 2, "ar": 1.0, "offset": 75}}
+{"tag": "wind-d300-rs-U-o25", "script": "wm.py", "args": {"task": "wind", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "offset": 25}}
+{"tag": "wind-true-rs-U-o25", "script": "wm.py", "args": {"task": "wind", "planner": "true_rs", "K": 512, "offset": 25}}
+{"tag": "wind-d300-rs-W-o25", "script": "wm.py", "args": {"task": "wind", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "beta": 0.0, "offset": 25}}
+{"tag": "wind-true-rs-W-o25", "script": "wm.py", "args": {"task": "wind", "planner": "true_rs", "K": 512, "beta": 0.0, "offset": 25}}
+{"tag": "wind-d300-rs-A9-o25", "script": "wm.py", "args": {"task": "wind", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "ar": 0.9, "offset": 25}}
+{"tag": "wind-true-rs-A9-o25", "script": "wm.py", "args": {"task": "wind", "planner": "true_rs", "K": 512, "ar": 0.9, "offset": 25}}
+{"tag": "wind-d300-rs-A95-o25", "script": "wm.py", "args": {"task": "wind", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "ar": 0.95, "offset": 25}}
+{"tag": "wind-true-rs-A95-o25", "script": "wm.py", "args": {"task": "wind", "planner": "true_rs", "K": 512, "ar": 0.95, "offset": 25}}
+{"tag": "wind-d300-rs-A1-o25", "script": "wm.py", "args": {"task": "wind", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "ar": 1.0, "offset": 25}}
+{"tag": "wind-true-rs-A1-o25", "script": "wm.py", "args": {"task": "wind", "planner": "true_rs", "K": 512, "ar": 1.0, "offset": 25}}
+{"tag": "wind-d300-rs-A1", "script": "wm.py", "args": {"task": "wind", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "ar": 1.0, "offset": 50}}
+{"tag": "wind-true-rs-A1", "script": "wm.py", "args": {"task": "wind", "planner": "true_rs", "K": 512, "ar": 1.0, "offset": 50}}
+{"tag": "wind-d300-rs-U-o75", "script": "wm.py", "args": {"task": "wind", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "offset": 75}}
+{"tag": "wind-true-rs-U-o75", "script": "wm.py", "args": {"task": "wind", "planner": "true_rs", "K": 512, "offset": 75}}
+{"tag": "wind-d300-rs-W-o75", "script": "wm.py", "args": {"task": "wind", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "beta": 0.0, "offset": 75}}
+{"tag": "wind-true-rs-W-o75", "script": "wm.py", "args": {"task": "wind", "planner": "true_rs", "K": 512, "beta": 0.0, "offset": 75}}
+{"tag": "wind-d300-rs-A9-o75", "script": "wm.py", "args": {"task": "wind", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "ar": 0.9, "offset": 75}}
+{"tag": "wind-true-rs-A9-o75", "script": "wm.py", "args": {"task": "wind", "planner": "true_rs", "K": 512, "ar": 0.9, "offset": 75}}
+{"tag": "wind-d300-rs-A95-o75", "script": "wm.py", "args": {"task": "wind", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "ar": 0.95, "offset": 75}}
+{"tag": "wind-true-rs-A95-o75", "script": "wm.py", "args": {"task": "wind", "planner": "true_rs", "K": 512, "ar": 0.95, "offset": 75}}
+{"tag": "wind-d300-rs-A1-o75", "script": "wm.py", "args": {"task": "wind", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "rs", "K": 512, "ar": 1.0, "offset": 75}}
+{"tag": "wind-true-rs-A1-o75", "script": "wm.py", "args": {"task": "wind", "planner": "true_rs", "K": 512, "ar": 1.0, "offset": 75}}
+{"tag": "wind-d300-cem-U-o25", "script": "wm.py", "args": {"task": "wind", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "offset": 25}}
+{"tag": "wind-true-cem-U-o25", "script": "wm.py", "args": {"task": "wind", "planner": "true_cem", "K": 256, "iters": 2, "offset": 25}}
+{"tag": "wind-d300-cem-W-o25", "script": "wm.py", "args": {"task": "wind", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "beta": 0.0, "offset": 25}}
+{"tag": "wind-true-cem-W-o25", "script": "wm.py", "args": {"task": "wind", "planner": "true_cem", "K": 256, "iters": 2, "beta": 0.0, "offset": 25}}
+{"tag": "wind-d300-cem-A9-o25", "script": "wm.py", "args": {"task": "wind", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "ar": 0.9, "offset": 25}}
+{"tag": "wind-true-cem-A9-o25", "script": "wm.py", "args": {"task": "wind", "planner": "true_cem", "K": 256, "iters": 2, "ar": 0.9, "offset": 25}}
+{"tag": "wind-d300-cem-A95-o25", "script": "wm.py", "args": {"task": "wind", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "ar": 0.95, "offset": 25}}
+{"tag": "wind-true-cem-A95-o25", "script": "wm.py", "args": {"task": "wind", "planner": "true_cem", "K": 256, "iters": 2, "ar": 0.95, "offset": 25}}
+{"tag": "wind-d300-cem-A1-o25", "script": "wm.py", "args": {"task": "wind", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "ar": 1.0, "offset": 25}}
+{"tag": "wind-true-cem-A1-o25", "script": "wm.py", "args": {"task": "wind", "planner": "true_cem", "K": 256, "iters": 2, "ar": 1.0, "offset": 25}}
+{"tag": "wind-d300-cem-A1", "script": "wm.py", "args": {"task": "wind", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "ar": 1.0, "offset": 50}}
+{"tag": "wind-true-cem-A1", "script": "wm.py", "args": {"task": "wind", "planner": "true_cem", "K": 256, "iters": 2, "ar": 1.0, "offset": 50}}
+{"tag": "wind-d300-cem-U-o75", "script": "wm.py", "args": {"task": "wind", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "offset": 75}}
+{"tag": "wind-true-cem-U-o75", "script": "wm.py", "args": {"task": "wind", "planner": "true_cem", "K": 256, "iters": 2, "offset": 75}}
+{"tag": "wind-d300-cem-W-o75", "script": "wm.py", "args": {"task": "wind", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "beta": 0.0, "offset": 75}}
+{"tag": "wind-true-cem-W-o75", "script": "wm.py", "args": {"task": "wind", "planner": "true_cem", "K": 256, "iters": 2, "beta": 0.0, "offset": 75}}
+{"tag": "wind-d300-cem-A9-o75", "script": "wm.py", "args": {"task": "wind", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "ar": 0.9, "offset": 75}}
+{"tag": "wind-true-cem-A9-o75", "script": "wm.py", "args": {"task": "wind", "planner": "true_cem", "K": 256, "iters": 2, "ar": 0.9, "offset": 75}}
+{"tag": "wind-d300-cem-A95-o75", "script": "wm.py", "args": {"task": "wind", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "ar": 0.95, "offset": 75}}
+{"tag": "wind-true-cem-A95-o75", "script": "wm.py", "args": {"task": "wind", "planner": "true_cem", "K": 256, "iters": 2, "ar": 0.95, "offset": 75}}
+{"tag": "wind-d300-cem-A1-o75", "script": "wm.py", "args": {"task": "wind", "depth": 3, "traj": 300, "rand_frac": 0.5, "planner": "cem", "K": 256, "iters": 2, "ar": 1.0, "offset": 75}}
+{"tag": "wind-true-cem-A1-o75", "script": "wm.py", "args": {"task": "wind", "planner": "true_cem", "K": 256, "iters": 2, "ar": 1.0, "offset": 75}}
